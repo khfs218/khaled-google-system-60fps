@@ -1,0 +1,24 @@
+{
+  "name": "khaled-google-system-60fps",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Khaled Tech — 60fps Mixed-Media UI Storytelling Hybrid Remotion Project (Google-Only $0 AI Video System)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "qa:stills": "node scripts/qa-stills.mjs",
+    "render:30": "remotion render src/index.ts KhaledGoogleSystem-30fps out/khaled-google-system-30fps.mp4 --codec=h264 --crf=17 --pixel-format=yuv420p",
+    "render:60": "remotion render src/index.ts KhaledGoogleSystem-60fps out/khaled-google-system-60fps.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.242",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
