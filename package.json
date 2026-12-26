@@ -11,6 +11,13 @@
     "render:60": "remotion render src/index.ts KhaledGoogleSystem-60fps out/khaled-google-system-60fps.mp4 --codec=h264 --crf=16 --pixel-format=yuv420p"
   },
   "dependencies": {
+    "@fontsource/amiri": "^6.0.0",
+    "@fontsource/aref-ruqaa": "^6.0.0",
+    "@fontsource/ibm-plex-sans-arabic": "^6.0.0",
+    "@fontsource/instrument-serif": "^6.0.0",
+    "@fontsource/jetbrains-mono": "^6.0.0",
+    "@fontsource/readex-pro": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.0",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "remotion": "4.0.242"

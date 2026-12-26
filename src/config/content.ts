@@ -6,26 +6,26 @@ export const CONTENT = {
   scene01: {
     kicker: 'الحقيقة التي يخفونها عنك',
     line1: 'الاشتراكات المدفوعة تبدأ من',
-    heroPrice: '+$60 / شهرياً',
+    heroPrice: '\u2066+$60\u2069 / شهرياً',
     subLine: 'وتحتاج حاسوباً قوياً؟',
     tags: [
-      {label: 'أدوات السكريبت', price: '+$20'},
-      {label: 'أدوات الصوت', price: '+$22'},
-      {label: 'حاسوب ومونتاج', price: '+$18'},
+      {label: 'أدوات السكريبت', price: '\u2066+$20\u2069'},
+      {label: 'أدوات الصوت', price: '\u2066+$22\u2069'},
+      {label: 'حاسوب ومونتاج', price: '\u2066+$18\u2069'},
     ],
   },
   scene02: {
     header: 'قائمة الإنتاج · 2026',
     tracks: [
-      {num: '1', title: 'اشتراكات مدفوعة ومعقّدة', sub: '$60+ شهرياً · حاسوب ثقيل', active: false, crossed: true},
-      {num: '2', title: 'أدوات جوجل فقط · $0', sub: 'من هاتفك · في 90 ثانية', active: true, crossed: false},
+      {num: '1', title: 'اشتراكات مدفوعة ومعقّدة', sub: '\u2066$60+\u2069 شهرياً · حاسوب ثقيل', active: false, crossed: true},
+      {num: '2', title: 'أدوات جوجل فقط · \u2066$0\u2069', sub: 'من هاتفك · في 90 ثانية', active: true, crossed: false},
       {num: '3', title: 'Gemini · AI Studio · Antigravity', sub: 'منظومة واحدة متكاملة', active: false, crossed: false},
-      {num: '4', title: 'جودة استوديو 60fps', sub: 'ريندر سحابي بالكامل', active: false, crossed: false},
+      {num: '4', title: 'جودة استوديو \u206660fps\u2069', sub: 'ريندر سحابي بالكامل', active: false, crossed: false},
     ],
   },
   scene03: {
     location: 'Oran · Google AI Ecosystem',
-    caption: 'منظومة واحدة من 4 خطوات تحوّل فكرتك إلى موشن غرافيك احترافي من هاتفك وبـ $0 🚀',
+    caption: 'منظومة واحدة من 4 خطوات تحوّل فكرتك إلى موشن غرافيك احترافي من هاتفك وبـ \u2066$0\u2069 🚀',
     baseLikes: 24810,
     commentsCount: 418,
   },
@@ -61,14 +61,14 @@ export const CONTENT = {
   scene07: {
     stepLabel: 'الخطوة 02 · صوت استوديو',
     toolName: 'Google AI Studio',
-    lufsValue: '-14 LUFS',
-    subPill: 'نبرة عميقة · إيقاع سريع · بدون ميكروفون · $0',
+    lufsValue: '\u2066-14 LUFS\u2069',
+    subPill: 'نبرة عميقة · إيقاع سريع · بدون ميكروفون · \u2066$0\u2069',
   },
   scene08: {
     eyebrow: 'GOOGLE AI STUDIO · TTS',
     steps: [
       {title: 'عمق النبرة', value: '94%', desc: 'صوت عميق وواثق بلا تقطيع'},
-      {title: 'سرعة الإيقاع', value: '1.15×', desc: 'حماسي ومشدود بلا وقفات مملة'},
+      {title: 'سرعة الإيقاع', value: '\u20661.15×\u2069', desc: 'حماسي ومشدود بلا وقفات مملة'},
       {title: 'مزامنة دقيقة', value: 'API 100%', desc: 'ضغطة واحدة · تزامن بالملي ثانية'},
     ],
     starPunch: 'بضغطة واحدة... وبصفر دولار',
@@ -87,7 +87,7 @@ export const CONTENT = {
       {title: 'ترجمة الكاريوكي RTL المتزامنة', color: '#34D399'},
       {title: 'دمج المؤثرات الصوتية SFX', color: '#F59E0B'},
     ],
-    footerBadge: 'ريندر سحابي كامل · 60fps',
+    footerBadge: 'ريندر سحابي كامل · \u206660fps\u2069',
   },
   scene11: {
     top: 'ما الذي يفصل فعلياً',
@@ -106,7 +106,7 @@ export const CONTENT = {
     subtitle: 'من الفكرة إلى النشر · من هاتفك فقط',
     tools: [
       {name: 'Gemini', role: 'العقل والسكريبت والمراجعة', color: '#A855F7'},
-      {name: 'Google AI Studio', role: 'صوت الاستوديو (-14 LUFS)', color: '#38BDF8'},
+      {name: 'Google AI Studio', role: 'صوت الاستوديو (\u2066-14 LUFS\u2069)', color: '#38BDF8'},
       {name: 'Google Antigravity', role: 'الموشن والريندر السحابي', color: '#34D399'},
     ],
   },
@@ -117,8 +117,8 @@ export const CONTENT = {
     take: '60FPS',
     director: 'KHALED TECH',
     camera: 'PHONE · CLOUD 4K',
-    tapeText: 'بأدوات جوجل فقط · $0',
+    tapeText: 'بأدوات جوجل فقط · \u2066$0\u2069',
     ctaPrimary: 'احفظ الفيديو الآن للتطبيق',
-    ctaSecondary: 'أرسله لصديقك الذي يؤجل البداية · @khaled.tech',
+    ctaSecondary: 'أرسله لصديقك الذي يؤجل البداية · \u2066@khaled.tech\u2069',
   },
 };

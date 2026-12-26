@@ -1,9 +1,28 @@
 import {continueRender, delayRender} from 'remotion';
 
+import '@fontsource/amiri/700.css';
+import '@fontsource/amiri/700-italic.css';
+import '@fontsource/aref-ruqaa/700.css';
+import '@fontsource/ibm-plex-sans-arabic/300.css';
+import '@fontsource/ibm-plex-sans-arabic/400.css';
+import '@fontsource/ibm-plex-sans-arabic/500.css';
+import '@fontsource/ibm-plex-sans-arabic/600.css';
+import '@fontsource/ibm-plex-sans-arabic/700.css';
+import '@fontsource/instrument-serif/400.css';
+import '@fontsource/instrument-serif/400-italic.css';
+import '@fontsource/jetbrains-mono/500.css';
+import '@fontsource/jetbrains-mono/700.css';
+import '@fontsource/jetbrains-mono/800.css';
+import '@fontsource/readex-pro/500.css';
+import '@fontsource/readex-pro/600.css';
+import '@fontsource/readex-pro/700.css';
+import '@fontsource/space-grotesk/500.css';
+import '@fontsource/space-grotesk/700.css';
+
 let loaded = false;
 
 /**
- * Authentic Swiss-Arabic & A24 Editorial Cinema Typography
+ * Authentic Swiss-Arabic & A24 Editorial Cinema Typography (Bundled locally via @fontsource)
  * Zero generic AI-template fonts (No Cairo, No Rubik, No Caveat).
  * - IBM Plex Sans Arabic: Razor-sharp Apple/Swiss Arabic UI & body
  * - Readex Pro: Heavy architectural Arabic display headlines
@@ -17,14 +36,8 @@ export const loadStudioFonts = () => {
   loaded = true;
 
   const handle = delayRender(
-    'Loading Editorial Studio Fonts (IBM Plex Sans Arabic, Readex Pro, Amiri, Aref Ruqaa, Instrument Serif, Space Grotesk, JetBrains Mono)'
+    'Loading Local Editorial Studio Fonts (IBM Plex Sans Arabic, Readex Pro, Amiri, Aref Ruqaa, Instrument Serif, Space Grotesk, JetBrains Mono)'
   );
-
-  const link = document.createElement('link');
-  link.rel = 'stylesheet';
-  link.href =
-    'https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,700;1,700&family=Aref+Ruqaa:wght@700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700;800&family=Readex+Pro:wght@500;600;700&family=Space+Grotesk:wght@500;700&display=swap';
-  document.head.appendChild(link);
 
   const done = () => continueRender(handle);
 

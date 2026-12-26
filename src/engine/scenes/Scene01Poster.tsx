@@ -116,7 +116,7 @@ export const Scene01Poster: React.FC = () => {
             <div
               style={{
                 fontFamily: FONT_DISPLAY,
-                fontSize: 54,
+                fontSize: 44,
                 fontWeight: 700,
                 lineHeight: 1.24,
                 color: '#170D07',
@@ -131,7 +131,7 @@ export const Scene01Poster: React.FC = () => {
               dir="ltr"
               style={{
                 fontFamily: FONT_MONO,
-                fontSize: 72,
+                fontSize: 64,
                 fontWeight: 800,
                 color: '#FEF2F2',
                 background: '#B91C1C',
